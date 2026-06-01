@@ -6,12 +6,6 @@ export const navLinks = [
   { label: '/bin/contact', href: '#contact' },
 ]
 
-export const philosophyPoints = [
-  'Clean Architecture & Domain Driven Design',
-  'Test-Informed Development Cycles',
-  'Scalable Cloud Infrastructure',
-]
-
 export const projectItems = [
   {
     title: 'Surefire Local',

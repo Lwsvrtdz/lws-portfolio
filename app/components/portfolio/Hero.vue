@@ -15,9 +15,9 @@
       </h1>
 
       <p class="mb-12 max-w-2xl border-l-2 border-primary/30 pl-6 text-xl text-on-surface-variant md:text-2xl">
-        Senior Fullstack Engineer | 6+ Years Exp | Laravel &amp; VueJS Specialist. <br>
+        Senior Fullstack Engineer | AI Automation Engineer | 6+ Years Exp | Laravel &amp; VueJS Specialist. <br>
         <span class="mt-2 block text-lg italic text-on-surface/60">
-          Crafting precision-engineered digital architectures.
+          Specializing in n8n, Zapier, and precision-engineered digital architectures.
         </span>
       </p>
 
@@ -30,10 +30,10 @@
           <span class="material-symbols-outlined text-sm">arrow_forward</span>
         </a>
         <a
-          href="#contact"
+          href="#availability"
           class="rounded-lg border border-outline-variant/30 bg-surface-container-high px-8 py-4 font-semibold text-on-surface transition-all hover:border-primary/50 hover:bg-primary/10"
         >
-          Initiate Connection
+          Open to Consulting
         </a>
       </div>
     </div>

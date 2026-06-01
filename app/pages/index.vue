@@ -5,7 +5,6 @@ import {
   experienceItems,
   footerLinks,
   navLinks,
-  philosophyPoints,
   projectItems,
   skillCards,
 } from '~/data/portfolio'
@@ -16,7 +15,6 @@ import {
     <PortfolioNavbar :links="navLinks" />
     <main class="pt-16">
       <PortfolioHero />
-      <PortfolioPhilosophy :points="philosophyPoints" />
       <PortfolioAvailability :services="availabilityServices" />
       <PortfolioProjects :projects="projectItems" />
       <PortfolioExperience :items="experienceItems" />
