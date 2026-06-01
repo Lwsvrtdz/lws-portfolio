@@ -14,12 +14,22 @@ export const philosophyPoints = [
 
 export const projectItems = [
   {
+    title: 'Surefire Local',
+    description:
+      'Backend engineer for a leading local marketing software platform that helps small businesses attract customers, grow profits, and maximize efficiency through an all-in-one marketing intelligence solution.',
+    image:
+      'https://www.surefirelocal.com/wp-content/uploads/2020/07/SurefireLocal.com-featured-image.png',
+    alt: 'Surefire Local featured marketing software platform image',
+    tags: ['Laravel', 'Backend Engineering', 'SaaS'],
+    href: 'https://www.surefirelocal.com/',
+  },
+  {
     title: 'Japan Nailist Association',
     description:
       'Contributed to the official website experience for the Japan Nailist Association, supporting a polished multilingual presence for a professional audience in Japan.',
     image:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuDOrwLpRtm7_wnjZpwQERjUSsQ8v1Z4HytJcxV6SqvewblvtT8WAOsZmfC8h9AxpvBOXYjI5KoWhPKq5K5C2qI94PI7Kk5K5fgZgH5_4KOpRuFcuynOQhPCQOw66g5kfZ2McpdK6XpkFSCqu2fLUtfZyqvURlPPX8smA4yRDmspJSfNUFcOAKu6x9HDSj-jfW0-_27nhXynTjJ7jd-FZ7oJANRFxgxgpPYBjIPiR_20jvVhZDulbmlLvOhD1ewj0Wjf4AHSY8VU2Mcw',
-    alt: 'Professional website showcase card representing work contributed to the Japan Nailist Association website',
+      'https://www.nail.or.jp/web/images/common/logo_footer.png',
+    alt: 'Japan Nailist Association official logo image',
     tags: ['Laravel', 'Web Development', 'International'],
     href: 'https://www.nail.or.jp/english/index.html',
   },
@@ -28,10 +38,20 @@ export const projectItems = [
     description:
       'Worked on Bonzo, a modern customer engagement platform focused on helping teams streamline communication and outreach through a polished web product.',
     image:
-      'https://lh3.googleusercontent.com/aida-public/AB6AXuAjzXvO7KWcDaSr544_bYqqVPQHOMCO1Vcrc1yWIjgEKSISXte_h60i1fEEFqvOW1yJuSBSJm-EefpxODW7ubYJEratEzCc1M_3rYVSnMRNLBoLqYxqo02KNuGk_vZK7narQj0Xv6sCE30ZaIL0W_8-19x9bqYBDlLT1XPh4txIRvqlVnmobkQZ3D9TTPWI-LVTrS8ADwSOIkBC0n88pRQgj8W9olbiIOAOJy6z3BQ-NFNNXSjb6Mft3FXG98dxR1inTVItXxJQVr7N',
-    alt: 'SaaS product showcase card representing engineering work contributed to the Bonzo platform',
+      'https://images.ctfassets.net/y2p9jke3kns1/6QGUUWn1AOZXlysBl3swAV/7a6d2b824fde0d36a0c9c8ccc4fcae83/homepage-1.gif',
+    alt: 'Bonzo homepage hero image for conversation software',
     tags: ['SaaS', 'Product Engineering', 'Full Stack'],
     href: 'https://getbonzo.com/',
+  },
+  {
+    title: 'Style by Global',
+    description:
+      'Full-stack engineer for Style Group, building and maintaining in-house CRM workflows and internal applications with Laravel and Vue.js to support day-to-day business operations.',
+    image:
+      'https://stylebyglobal.com/wp-content/uploads/2024/02/Style_map_about-us-1536x887-1.png',
+    alt: 'Style by Global corporate website and international brand showcase',
+    tags: ['Laravel', 'Vue.js', 'CRM', 'Full Stack'],
+    href: 'https://stylebyglobal.com/',
   },
 ]
 
@@ -56,7 +76,7 @@ export const experienceItems = [
     company: 'Style Group',
     period: 'Nov 2022 - Nov 2023 · 1 yr 1 mo',
     description:
-      'Created and maintained in-house applications used by company employees, with work centered on Laravel, test-driven development, and internal product delivery.',
+      'Worked as a full-stack engineer using Laravel and Vue.js to build and manage the company CRM and other in-house applications used across internal teams.',
   },
   {
     role: 'Backend Software Engineer',
