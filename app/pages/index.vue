@@ -19,6 +19,7 @@ import {
       <PortfolioProjects :projects="projectItems" />
       <PortfolioExperience :items="experienceItems" />
       <PortfolioSkills :cards="skillCards" />
+      <PortfolioPhilosophy :points="philosophyPoints" />
       <PortfolioContact :links="contactLinks" />
     </main>
     <PortfolioFooter :links="footerLinks" />
